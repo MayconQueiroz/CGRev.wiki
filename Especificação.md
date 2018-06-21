@@ -31,11 +31,11 @@ ocultação de superfícies _z-buffer_. (50 pontos).
 
 ## Entrega
 
-- **Etapa 1: 12/06/2018 (100 pontos)** ~ Adiado para 19/06/2018 devido a semana de paralisação (Nº 022/2018-GRE ~ N 024/2018-GRE)
+- **Etapa 1: 12/06/2018 (100 pontos)** ~ Adiado para **19/06/2018** devido a semana de paralisação (Nº 022/2018-GRE ~ N 024/2018-GRE)
 
 **Requisitos** 1, 2, 3, 4 e 5.
 
-- **Etapa 2: 07/08/2018 (100 pontos)** ~ Adiado para 14/08/2018 devido a semana de paralisação (Nº 022/2018-GRE ~ N 024/2018-GRE)
+- **Etapa 2: 07/08/2018 (100 pontos)** ~ Adiado para **14/08/2018** devido a semana de paralisação (Nº 022/2018-GRE ~ N 024/2018-GRE)
 
 **Requisitos** 6, 7, 8.
 
