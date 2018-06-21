@@ -1,3 +1,5 @@
+Especificação originalmente retirada de http://www.inf.unioeste.br/~adair/CG/Trabalhos/Trabalho%201%20-%20CG%202018.pdf
+
 Modelagem de objetos é o processo da computação gráfica onde são criadas representações de objetos reais ou imaginários. Diversas técnicas são utilizadas para realizar modelagem de objetos, como: instanciamento primitivo, modelagem CSG, modelagem por representação de fronteiras, modelagem baseada em características, metaballs e outras. Na modelagem baseada em características (_sweep_) objetos 3D podem ser gerados por extrusão, revolução, deslizamento ou lançamento (_loft_). Neste trabalho objetos 3D devem ser construídos usando exclusivamente a técnica de revolução, que consiste em modelar um perfil 2D que deverá ser rotacionado de θ° ao longo de um dos eixos principais (x, y ou z).
 
 O processo para se gerar um objeto 3D, por revolução, é exemplificado na figura abaixo. 
