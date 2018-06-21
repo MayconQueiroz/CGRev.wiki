@@ -8,7 +8,7 @@ O processo para se gerar um objeto 3D, por revolução, é exemplificado na figu
 Da esquerda para a direita: Modelo do perfil 2D, Definição dos parâmetros de rotação, Sólido gerado por revolução do perfil
 modelado.
 
-Na figura 01-a um perfil 2D é modelado usando uma sequência de linhas (_polyline_). Com a _polyline_ selecionada, abre-se um diálogo para configurar os parâmetros da revolução (figura 01-b); os parâmetros essenciais para a revolução são três: O ângulo 0 < θ ≤ 360, o número de seções a serem geradas e o eixo sobre o qual deverá ser feita a revolução. Ao final do processo o objeto 3D modelado segundo o perfil e os parâmetros definidos pelo usuário serão apresentados em todas as janelas do software.
+Na figura mais a esquerda, um perfil 2D é modelado usando uma sequência de linhas (_polyline_). Com a _polyline_ selecionada, abre-se um diálogo para configurar os parâmetros da revolução (figura do meio); os parâmetros essenciais para a revolução são três: O ângulo 0 < θ ≤ 360, o número de seções a serem geradas e o eixo sobre o qual deverá ser feita a revolução. Ao final do processo o objeto 3D modelado segundo o perfil e os parâmetros definidos pelo usuário serão apresentados em todas as janelas do software.
 
 ## Requisitos
 
