@@ -13,7 +13,13 @@ O cabeçalho do arquivo possui 1 byte dividido em
 
 ## Perfil
 
-Arquivos de perfil utilizam o sexto bit para indicar se a forma é fechada (ponto final = ponto inicial) para criação das arestas, onde 1 é fechado e 0 não é fechada.
+### V0
+
+Na versão 0 gravavam todos os pontos sequenciais, caso o perfil fosse fechado, o ponto inicial era reescrito no final para garantir que o perfil iniciaria e terminaria no mesmo ponto.
+
+### V1
+
+Na versão 1, o sexto bit é utilizado para indicar se a forma é fechada (ponto final = ponto inicial) para criação das arestas, onde 1 é fechado e 0 não é fechada.
 
 Após o cabeçalho, são inseridos todos os pontos, um a um com duas coordenadas em formato _double_, sendo x e y respectivamente. Através do bit de forma fechada, é criada uma aresta adicional que vai do último ponto lido até o primeiro.
 
