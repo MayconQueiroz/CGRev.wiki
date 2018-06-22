@@ -1,1 +1,1 @@
-Código aprovado e controlado pelo [Conselho dos Maycons](http://centroburocraticomayconq96.weebly.com/ccodigos.html)
+Código e documentação aprovados e controlados pelo [Conselho dos Maycons](http://centroburocraticomayconq96.weebly.com/ccodigos.html)
