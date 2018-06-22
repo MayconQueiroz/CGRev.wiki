@@ -4,7 +4,7 @@ Arquivos utilizados pelo programa possuem a extensão .acr
 
 O cabeçalho do arquivo possui 1 byte dividido em
 
-| Bit Início | Descrição |
+| Bit Início (Big endian) | Descrição |
 | -- | ------------ |
 | 1  | Versão do arquivo |
 | 5  | (0)Perfil/(1)Cena |
