@@ -34,7 +34,7 @@ Para fechar a forma no eixo, basta selecionar a opção "Fecha Eixo", que criar�
 
 ![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://2.bp.blogspot.com/-tEiBgYw3cA4/Wy2TL_UHEvI/AAAAAAAAAQM/gXc9rMPcvc01VzqliXJuCR1oEzQAIwKqgCLcBGAs/s1600/Perfil8.png)
 
-![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://4.bp.blogspot.com/-KP7Z1Ev_NsM/Wy2TL4pFENI/AAAAAAAAAQQ/lXNAUPIaz5Y1dl7wxVm-EpU4Ucr66TRkACLcBGAs/s1600/Perfil9.png)
+![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://1.bp.blogspot.com/-a8hdT2Q4g5E/Wy2T0Tvz4HI/AAAAAAAAAQc/74d-9usc2lIoO3HE5IIjv9almRtJxfA0gCLcBGAs/s1600/Perfil9-1.png)
 
 ### Selecionando Modelos pré-configurados
 
