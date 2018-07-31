@@ -12,30 +12,71 @@ Pode-se observar em tal tela quatro painéis de desenho: frontal, lateral, topo 
 
 Para desenhar um perfil, deve-se selecionar a opção "Adicionar" na aba "Objetos", após selecionada tal opção a seguinte tela aparecerá
 
-![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://1.bp.blogspot.com/-_1vvp5BHniw/Wy2K1Hc0oaI/AAAAAAAAAPc/KuwAgpryIRMOWpuUWFh5CDsCWfwIGIeNgCLcBGAs/s1600/Perfil2.png)
+![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://1.bp.blogspot.com/-Vmz607P5cDg/W1-pM-d79oI/AAAAAAAAATY/VLbtUMoP99IISmhzlff0OZaPTFv6MYs5wCLcBGAs/s1600/Perfil1.png)
 
 Em tal tela, a linha vertical da esquerda representa o eixo y, onde o ponto mais próximo dela possui coordenadas 0 em x; enquanto a linha horizontal inferior representa o eixo x, onde o ponto mais próximo dela possui coordenadas 0 em y. Vale ressaltar que o perfil criado será sempre rotacionado em relação ao eixo y (linha vertical da esquerda).
 
 Para desenhar um perfil, basta clicar dentro da área delimitada pela borda para marcar um ponto. Com dois pontos o sistema automaticamente criará uma aresta como apresentado na figura abaixo
 
-![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://4.bp.blogspot.com/-l0rok38RLLs/Wy2PcJnrJPI/AAAAAAAAAPw/ZYSDtvCwUhk-1BI2YJSRcMIPe-1D31C3wCLcBGAs/s1600/Perfil4.png)
+![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://4.bp.blogspot.com/-QUcQFHkPPi8/W2BfO32RY0I/AAAAAAAAAVY/rce_J_Y4esMgPAFmjAjRSsa0IC9IiqEjQCLcBGAs/s1600/Perfil2.png)
 
 Para selecionar um ponto no eixo y (zerar a coordenada x), basta selecionar a opção "Selecionar Eixo", após tal ação, basta clicar em qualquer ponto da janela que apenas a altura será considerada e a coordenada x será zerada como apresentado nas figuras abaixo o traçado de uma aresta com a utilização de tal ferramenta.
 
-![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://3.bp.blogspot.com/-e9L6abDFzPY/Wy2PcIXAl-I/AAAAAAAAAP0/I_0pgGg8XeEUw7DNhqBy4Y3T2PdfD1GvwCLcBGAs/s1600/Perfil6.png)
+![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://3.bp.blogspot.com/-dH1VxGVcuug/W2BfO8ylNGI/AAAAAAAAAVg/wOp-Yk5B7h4gZWF0q8cTBzLCOkYpTKDFACLcBGAs/s1600/Perfil3.png)
 
-![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://2.bp.blogspot.com/-b00t9Thk5ig/Wy2PcGyJsFI/AAAAAAAAAPs/CApNVbrogg8W9aEYnOo9JE7F71KAsgyBACLcBGAs/s1600/Perfil5.png)
+![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://1.bp.blogspot.com/-pGJvORrH37c/W2BfPf22aJI/AAAAAAAAAVk/P01PA-0NWX8lngZKAzaky__pLf6TzKM8QCLcBGAs/s1600/Perfil4.png)
 
 Para fechar a forma no eixo, basta selecionar a opção "Fecha Eixo", que criará uma linha horizontal com a mesma coordenada y do ultimo ponto escolhido mas com x zerado como apresentado na figura abaixo
 
-![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://3.bp.blogspot.com/-wDsPGjY_Eow/Wy2Pcm__81I/AAAAAAAAAP4/e7ruv4TOaxorFuYyES0dntkTMBMs50E_wCLcBGAs/s1600/Perfil7.png)
+![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://4.bp.blogspot.com/-E0iCBwyvKgY/W1-pSu71buI/AAAAAAAAAUM/ks8M0KzJjf4HtgZddwI8coMsTAOWeLAtQCLcBGAs/s1600/Perfil5.png)
 
 É possível também fechar formas desenhadas (com três pontos ou mais), para isto basta selecionar a opção "Fechar forma", que gera uma aresta do último ponto até o primeiro. Devido a uma limitação, se fechado um perfil, o usuário fica impedido de continuar o desenho. Nas figuras abaixo, pode-se observar duas arestas desenhadas e logo após a seleção da opção para fechar a forma.
 
-![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://2.bp.blogspot.com/-tEiBgYw3cA4/Wy2TL_UHEvI/AAAAAAAAAQM/gXc9rMPcvc01VzqliXJuCR1oEzQAIwKqgCLcBGAs/s1600/Perfil8.png)
+![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://3.bp.blogspot.com/-PkAuTke638Q/W2BfPoM1pgI/AAAAAAAAAVo/hXblcEUHTVgqJGJxZacJKqXe2OVnNGogQCLcBGAs/s1600/Perfil6.png)
 
-![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://1.bp.blogspot.com/-a8hdT2Q4g5E/Wy2T0Tvz4HI/AAAAAAAAAQc/74d-9usc2lIoO3HE5IIjv9almRtJxfA0gCLcBGAs/s1600/Perfil9-1.png)
+![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://1.bp.blogspot.com/-V3XY8I_mGsY/W1-pTiBiarI/AAAAAAAAAUU/u1Bp_oCVfGwhkt-hep3Y-No5Z2aFWCu6gCLcBGAs/s1600/Perfil7.png)
+
+Para apagar a última aresta criada, basta selecionar a opção "Apaga". Como apresentado nas figuras abaixo
+
+![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://1.bp.blogspot.com/-SzNhTQdO9JQ/W2BfQN2YPFI/AAAAAAAAAVs/ZCKfbdLVYd8IyL1XL1HavNRaC5wZwbZ6ACLcBGAs/s1600/Perfil8.png)
+
+![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://1.bp.blogspot.com/-m2nzmXKMwCc/W1-pUos4HDI/AAAAAAAAAUc/3p_eVA5GUUoruxV2dD1FK1NVysPchf17ACLcBGAs/s1600/Perfil9.png)
+
+### Desenhando uma curva
+Através do software é possível desenhar uma curva de Bezier para maior precisão de elementos curvos em cena. Para isto, basta que pelo o menos um ponto tenha sido inserido na área de desenho; seleciona-se então a opção "Iniciar/Parar" na área de Bezier.
+
+![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://2.bp.blogspot.com/-PNU460toF3g/W2BfOHRmQrI/AAAAAAAAAVI/mPYlVWopGy09qvBdgxhlvS_rSav7WFvtQCLcBGAs/s1600/Perfil10.png)
+
+![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://1.bp.blogspot.com/-9wgDehnYf4Q/W1-pNd6xzTI/AAAAAAAAATg/Jlmwm32vELYCy5xCkqSEjb8LpdkeqZ7xwCLcBGAs/s1600/Perfil11.png)
+
+O quadrado azul apresenta o primeiro ponto da curva; em seguida devem-se definir os pontos 2, 3 e 4 respectivamente como apresentado nas figuras a seguir.
+
+![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://3.bp.blogspot.com/-5dDPTtYfKqE/W2BfOIv8kII/AAAAAAAAAVQ/3L9JvqmPQX4xb-zoaWfMgSjdPk-9DPFCACLcBGAs/s1600/Perfil12.png)
+
+![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://3.bp.blogspot.com/-sGMIN8ZhL1s/W2BfOIfE2jI/AAAAAAAAAVM/fGFv9hIcp0UQSztUHb0_LfJ0Wic-YAyUACLcBGAs/s1600/Perfil13.png)
+
+![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://4.bp.blogspot.com/-8iOzGvWQrNU/W2BfOgLcS6I/AAAAAAAAAVU/fCV6BaUh2oQbf1-wuJtmvTu_FHwB2VcDwCLcBGAs/s1600/Perfil14.png)
+
+Caso algum ponto fique fora da posição desejada, é possível movê-lo, clicando sobre o ponto, arrastando e soltando sobre a nova posição desejada como no exemplo a seguir com o ponto 2.
+
+![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://3.bp.blogspot.com/-Ytg5XXVP-cs/W2BfOiqMcHI/AAAAAAAAAVc/mTyxJu-FeysLJkcHCE4bDugz2skEtkT6ACLcBGAs/s1600/Perfil15.png)
+
+Quando concluída, a curva pode ser anexada ao desenho final pressionando novamente o botão "Iniciar/Parar". Uma vez finalizada, a curva não pode mais ser editada, mas mais curvas podem ser inseridas seguindo o mesmo processo.
+
+![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://2.bp.blogspot.com/-WPHPKnayzcU/W1-pPtcdV8I/AAAAAAAAAT0/-BS6Bqp7y9EXeEbU5M3GVOZFq8sDVziTgCLcBGAs/s1600/Perfil16.png)
+
+Pode-se ainda alterar a quantidade de segmentos que aproximarão a curva (até 50), alterando o valor apresentado no campo logo abaixo do botão "Iniciar/Parar" como apresentado nas figuras a seguir
+
+![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://1.bp.blogspot.com/-TPy-3k7YxiA/W1-pQP33_oI/AAAAAAAAAT4/qnpHFQ6s6GoGVp_R3Vfuo8huwkQQ9iCtgCLcBGAs/s1600/Perfil17.png)
+
+![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://3.bp.blogspot.com/-kUGBYNge4h8/W1-pQnippuI/AAAAAAAAAT8/znuP-E6KVBEW7JdAFf7nIDohCURxOL5XACLcBGAs/s1600/Perfil18.png)
 
 ### Selecionando Modelos pré-configurados
 
-![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://4.bp.blogspot.com/-_LgvkvO5j3s/Wy2K1OC6A3I/AAAAAAAAAPU/nOLPuJ3FhFozvtahO1m2MjT3zzqOI6neACLcBGAs/s1600/Perfil3.png)
+O programa possui modelos pré-configurados disponíveis para seleção. Para escolher algum destes modelos, basta selecionar a opção "Carregar Modelos" e a janela abaixo aparecerá
+
+![Infelizmente alguém tá tirando a minha imagem do ar. Me manda um email cobrando: mayconq96@gmail.com](https://2.bp.blogspot.com/-Bt0c-hm-Z-A/W1-pM0tWLWI/AAAAAAAAATU/6-I7pQFK3h8d3nuS9qMW6_OZO3YSZQPXwCLcBGAs/s1600/Modelos1.png)
+
+Basta selecionar um dos modelos no painel da direita e uma visualização prévia é apresentada no painel a esquerda. A esfera e o toroide podem ter a quantidade de segmentos alterada através do campo abaixo do painel. Uma vez selecionado, o modelo pode ser carregado a janela do perfil utilizando a opção "Selecionar".
+
+
