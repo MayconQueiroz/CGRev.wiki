@@ -29,10 +29,14 @@ Após o cabeçalho, são inseridos todos os pontos, um a um com duas coordenadas
 
 Na versão 0, após o cabeçalho, há um byte que indica o que virá em seguida, podendo ser 
 
-| Valor | Item | Ação necessária |
+| Valor | Item | Leitura posterior necessária |
 | -- | ---- |  ---- |
 | 0 | Objeto | Pode-se ler o próximo byte diretamente já que nenhuma informação adicional é inserida |
 | 1 | Ponto | Deve-se ler três valores _double_ x, y e z coordenadas do ponto a ser inserido na lista |
 | 2 | Aresta | Deve-se ler seis valores _double_, que correspondem as coordenadas x, y e z do ponto inicial da aresta e x, y e z do ponto final da aresta |
 
-Nesta versão, não existe nenhuma utilização dos dados dos pontos, sendo que estes são completamente dispensáveis, mas ainda necessários para a construção dos objetos.
+Nesta versão, não existe nenhuma utilização dos dados dos pontos, sendo que estes são completamente dispensáveis; caso hajam dois objetos, todas as arestas do primeiro objeto precisam ser identificadas antes do byte de identificação que indica o segundo objeto apareça, pois este byte iniciará um novo objeto no programa.
+
+### V1
+
+Versão 1 ainda não definida
