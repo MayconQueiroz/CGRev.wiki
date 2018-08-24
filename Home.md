@@ -4,4 +4,4 @@ Para especificação do trabalho consultar [Especificação](https://github.com/
 
 Para detalhes da implementação dos arquivos de cenas e de perfil consultar [Formatação de arquivos](https://github.com/MayconQueiroz/CGRev/wiki/Formatacao-de-arquivos)
 
-Para manuais do usuário consultar [Manual do Usuário](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario)
+Para guias de utilização consultar [Manual do Usuário](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario)
