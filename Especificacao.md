@@ -35,7 +35,7 @@ ocultação de superfícies _z-buffer_. (50 pontos).
 
 **Requisitos** 1, 2, 3, 4 e 5.
 
-- **Etapa 2: 07/08/2018 (100 pontos)** ~ Adiado para **14/08/2018** devido a semana de paralisação (Nº 022/2018-GRE ~ N 024/2018-GRE)
+- **Etapa 2: 07/08/2018 (100 pontos)** ~ Adiado para **20/11/2018**
 
 **Requisitos** 6, 7, 8.
 
