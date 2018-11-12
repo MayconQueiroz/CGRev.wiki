@@ -1,5 +1,10 @@
 Para utilização do sistema pode-se consultar os seguintes tópicos de ajuda
 
+1. [Sobre a tela principal](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#sobre-a-tela-principal)
+2. [Desenhando um perfil](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#desenhando-um-perfil)
+    * [Desenhando uma curva](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#desenhando-uma-curva)
+3. [Selecionando modelos pré-configurados](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#selecionando-modelos-pré-configurados)
+
 ## Sobre a tela principal
 
 Ao abrir o programa, a seguinte tela será exibida
