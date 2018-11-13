@@ -39,4 +39,22 @@ Nesta versão, não existe nenhuma utilização dos dados dos pontos, sendo que 
 
 ### V1
 
-Versão 1 ainda não definida
+Na versão 1, após o cabeçalho, pode-se encontrar os objetos descritos no formato que se segue
+
+| Índice | Offset (Bytes) | Tamanho (Bytes) | Conteúdo |
+| -------|------- | --------------- | -------- |
+| 0 | 0 | 3 | Cor RGB do objeto |
+| 1 | 3 | 1 | 1 indica que o objeto é fechado, 0 indica que é aberto. Neste caso, fechado indica que o objeto não possui a parte interna visível |
+| 2 | 4 | 2 | Quantidade de pontos descritos a seguir |
+| 3 | 6 | N*24 | Coordenadas x, y e z de cada um dos pontos que compõe o objeto (três double) | 
+| 4 | 6+(N*24) | 2 | Quantidade de arestas descritas a seguir |
+| 5 | 8+(N*24) | M*8 | 4 short int contendo respectivamente: Índice do ponto inicial, índice do ponto final, índice da face da esquerda, índice da face da direita | 
+| 6 | 8+(N\*24)+(M\*8) | 2 | Quantidade de faces descritas a seguir | 
+| 7 | 10+(N\*24)+(M\*8) | F*3 | Primeiro byte em 0, indica nova face, em 1 indica continuação da face atual. Dois bytes seguintes, índice da aresta na face.¹ | 
+
+¹ Ex.: 0(Nova face)12(Primeira aresta da face)1(Continua na mesma face)13(Segunda aresta da face)1(Continua na mesma face)8(Terceira aresta da mesma face)0(Nova face)9(Primeira aresta da nova face)[...]
+
+* Índices 0 ao 7 se repetem para cada objeto da cena
+* Índice 3 se repete a quantidade de vezes que Houverem pontos na cena (informados pelo índice 2)
+* Índice 5 se repete a quantidade de vezes que Houverem arestas na cena (informadas pelo índice 4)
+* Índice 7 se repete a quantidade de vezes que Houverem faces na cena (informadas pelo índice 6)
