@@ -9,6 +9,7 @@
 * [Cena](https://github.com/MayconQueiroz/CGRev/wiki/Formatacao-de-arquivos#cena)
   * [V0](https://github.com/MayconQueiroz/CGRev/wiki/Formatacao-de-arquivos#v0-1)
   * [V1](https://github.com/MayconQueiroz/CGRev/wiki/Formatacao-de-arquivos#v1-1)
+  * [V2](https://github.com/MayconQueiroz/CGRev/wiki/Formatacao-de-arquivos#v2)
 
 **Manual do Usuário**
 * [Tela principal](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#sobre-a-tela-principal)
