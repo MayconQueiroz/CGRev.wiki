@@ -58,3 +58,7 @@ Na versão 1, após o cabeçalho, pode-se encontrar os objetos descritos no form
 * Índice 3 se repete a quantidade de vezes que Houverem pontos na cena (informados pelo índice 2)
 * Índice 5 se repete a quantidade de vezes que Houverem arestas na cena (informadas pelo índice 4)
 * Índice 7 se repete a quantidade de vezes que Houverem faces na cena (informadas pelo índice 6)
+
+### V2
+
+A versão 2 conta com (além do cabeçalho padrão) os objetos escritos via função do java "writeObject", implementada na classe "ObjectOutputStream". Isto acaba deixando os arquivos mais pesados, mas garante a leitura. Nesta versão apenas os objetos são descritos.
