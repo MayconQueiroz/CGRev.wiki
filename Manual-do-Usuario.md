@@ -1,7 +1,20 @@
 Para utilização do sistema pode-se consultar os seguintes tópicos de ajuda
 
 1. [Sobre a tela principal](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#sobre-a-tela-principal)
+    * [Opções de objetos](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#opções-de-objetos)
+       * [Seleção](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#seleção)
+       * [Translação](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#translação)
+       * [Rotação](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#rotação)
+       * [Escala](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#escala)
+       * [Apagar](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#apagar)
+       * [Alterar cor](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#seleção-da-cor-do-objeto)
+    * [Opções de ambiente](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#opções-de-ambiente)
+       * [Redesenhar](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#redesenhar)
+       * [Modo de Apresentação](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#opções-de-apresentação-dos-objetos)
+       * [Opções de visualização perspectiva](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#opções-de-visualização-perspectiva)
 2. [Desenhando um perfil](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#desenhando-um-perfil)
+    * [Opções de rotação](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#opções-de-rotação)
+    * [Opções de desenho](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#opções-de-desenho)
     * [Desenhando uma curva](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#desenhando-uma-curva)
 3. [Selecionando modelos pré-configurados](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#selecionando-modelos-pré-configurados)
 
