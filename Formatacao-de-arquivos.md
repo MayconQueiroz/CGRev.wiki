@@ -61,4 +61,4 @@ Na versão 1, após o cabeçalho, pode-se encontrar os objetos descritos no form
 
 ### V2
 
-A versão 2 conta com (além do cabeçalho padrão) os objetos escritos via função do java "writeObject", implementada na classe "ObjectOutputStream". Isto acaba deixando os arquivos mais pesados, mas garante a leitura. Nesta versão apenas os objetos são descritos.
+Na versão 2, após o cabeçalho, pode-se encontrar os objetos escritos via função do java "writeObject", implementada na classe "ObjectOutputStream". Isto acaba deixando os arquivos mais pesados, mas garante a leitura. Nesta versão apenas os objetos são descritos.
