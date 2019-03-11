@@ -26,7 +26,7 @@ Ao abrir o programa, a seguinte tela será exibida
 
 Pode-se observar em tal tela quatro painéis de desenho: frontal, lateral, topo e perspectiva. Na área a direita da janela, existem duas abas como na imagem, a aba de objetos permite a criação e manipulação de objetos enquanto a aba de ambiente permite configurações de como os objetos são exibidos em tela. Cada uma das funcionalidades será melhor explicada em sequência.
 
-Para criação de um objeto, deve-se pressionar o botão "Adicionar" na aba Objetos da tela principal. Para mais detalhes sobre a criação de objetos ver [Desenhando um perfil(https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#desenhando-um-perfil). 
+Para criação de um objeto, deve-se pressionar o botão "Adicionar" na aba Objetos da tela principal. Para mais detalhes sobre a criação de objetos ver [Desenhando um perfil](https://github.com/MayconQueiroz/CGRev/wiki/Manual-do-Usuario#desenhando-um-perfil). 
 
 Com a inserção, os objetos são automaticamente desenhados em tela, como apresentado a seguir, onde objetos selecionados tem a aresta pintada em azul, enquanto objetos não selecionados possuem arestas pretas.
 
