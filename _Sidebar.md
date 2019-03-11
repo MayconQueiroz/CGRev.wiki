@@ -1,6 +1,6 @@
 [**Especificação**](https://github.com/MayconQueiroz/CGRev/wiki/Especificacao)
 
-]**Formatação de arquivos**](https://github.com/MayconQueiroz/CGRev/wiki/Formatacao-de-arquivos)
+[**Formatação de arquivos**](https://github.com/MayconQueiroz/CGRev/wiki/Formatacao-de-arquivos)
 * [Estruturação básica](https://github.com/MayconQueiroz/CGRev/wiki/Formatacao-de-arquivos#estruturação-básica)
 * [Perfil](https://github.com/MayconQueiroz/CGRev/wiki/Formatacao-de-arquivos#perfil)
   * [V0](https://github.com/MayconQueiroz/CGRev/wiki/Formatacao-de-arquivos#v0)
